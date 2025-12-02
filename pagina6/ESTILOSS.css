@@ -1,0 +1,102 @@
+.sombra-suave{
+    font-size:x-large;
+    color: #2c3e50;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    }
+    
+    
+    .neon {
+        font-size:large;
+    color: #e06f24;
+    text-shadow: 0 0 5px #00ffff, 0 0 10px #00ffff, 0 0 20px #00ffff;
+    }
+    
+    
+    .degradado {
+        font-size:large;
+    background: linear-gradient(to right, #ff6b6b, #feca57);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    }
+    
+    
+    .animado-color {
+        font-size:large;
+    animation: cambioColor 3s infinite;
+    }
+    @keyframes cambioColor {
+    0% { color: #e74c3c; }
+    50% { color: #f1c40f; }
+    100% { color: #2ecc71; }
+    }
+    
+    
+    .borde-texto {
+        font-size:large;
+    color: rgb(22, 26, 255);
+    font-weight: bold;
+    -webkit-text-stroke: 1px black;
+    }
+    
+    .flotante {
+        font-size:large;
+    animation: flotar 2s ease-in-out infinite;
+    }
+    @keyframes flotar {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+    }
+    
+    .fondo-resaltado {
+        font-size:large;
+    background-color: #ffeaa7;
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: #2d3436;
+    }
+    
+    
+    .maquina {
+        font-size:large;
+    font-family: 'Courier New', monospace;
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: 2px solid;
+    animation: escribir 4s steps(30) infinite;
+    }
+    @keyframes escribir {
+    from { width: 0; }
+    to { width: 100%; }
+    }
+    
+    
+    .zoom-hover {
+        font-size:large;
+    transition: transform 0.3s ease;
+    }
+    .zoom-hover:hover {
+    transform: scale(1.2);
+    }
+    
+    
+    .pixelado {
+        font-size:large;
+    font-family: 'Press Start 2P', cursive;
+    color: #ff4757;
+    
+    }
+
+    .galeria {
+        font-size:large;
+        width: 220px;
+height: auto;
+transition: transform 0.5s ease, box-shadow 0.5s ease;
+transform-style: preserve-3d;
+border-radius: 10px;
+cursor: pointer;
+}
+.estilo1:hover {
+    font-size:large;
+transform: rotateY(15deg) scale(1.1);
+box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}

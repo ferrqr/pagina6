@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<HTml lang="ES">
+<HEad>
+<METa charset="UTF-8">
+    <STYle>
+            form {
+      background-color: #eafbea;
+      padding: 20px;
+      border-radius: 8px;
+      max-width: 500px;
+      margin: auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+      color: #2d3436;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    </STYle>
+     <link rel="stylesheet" href="Estilos.css">
+
+</HEad>
+<BOdy>
+    <header>
+        <nav class="navbar">
+            <ul>
+                <li><a href="INDEX.html">INICIO</a></li>
+                <li><a href="PAG2.html">DESCRIPCION</a></li>
+                <li><a href="PAG3.html">ESTADISTICAS</a></li>
+                <li><a href="PAG4.html">INSTITUCIONES</a></li>
+                <li><a href="PAG5.html">ESCUESTA</a></li>
+                <li><a href="PAG6.html">DESARROLLADORES</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<center>
+        <h1>Encuesta</h1>
+</center>
+
+<FORm id="miFormulario">
+
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre">
+
+    <label for="fecha">Fecha de nacimiento:</label>
+    <input type="date" id="fecha">
+    
+    <label for="sexo">Sexo:</label>
+    <select id="sexo">
+        <option value="">Seleccione...</option>
+        <option value="Femenino">Femenino</option>
+        <option value="Masculino">Masculino</option>
+        <option value="Otro">Otro</option>
+    </select>
+
+    <label for="descripcion">¿Qué entiendes por drogadicción?</label>
+    <input type="text" id="descripcion">
+
+    <label for="conocer">¿Conoces a alguien que haya consumido drogas?</label>
+    <select id="conocer">
+        <option value="">Seleccione...</option>
+        <option value="Sí">Sí</option>
+        <option value="No">No</option>
+    </select>
+
+    <label for="edades">¿A qué edad crees que las personas empiezan a consumir drogas?</label>
+    <input type="number" id="edades">
+
+    <label for="tipos">¿Qué tipos de drogas has escuchado mencionar? </label>
+    <input type="text" id="tipos">
+
+    <label for="afecta">¿Crees que el consumo de drogas afecta el rendimiento escolar o laboral?</label>
+    <select id="afecta">
+        <option value="">Seleccione...</option>
+        <option value="Sí">Sí</option>
+        <option value="No">No</option>
+        <option value="Tal vez">Tal vez</option>
+    </select>
+
+    <label for="prevencion">¿Qué crees que se podría hacer para prevenir la drogadicción?</label>
+    <input type="text" id="prevencion">
+
+    <label for="influencia">¿Crees que la influencia de amigos afecta el consumo de drogas?</label>
+    <select id="influencia">
+        <option value="">Seleccione...</option>
+        <option value="Sí">Sí</option>
+        <option value="No">No</option>
+        <option value="Tal vez">Tal vez</option>
+    </select>
+
+    <label for="informacion">¿Has recibido información sobre los riesgos de las drogas?</label>
+    <select id="informacion">
+        <option value="">Seleccione...</option>
+        <option value="Sí">Sí</option>
+        <option value="No">No</option>
+    </select>
+
+</FORm>   
+</BOdy>
+</HTml>
+</html>
